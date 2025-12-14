@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base Backgrounds - Deep Slate/Space Grey */
+    --background: 222 47% 11%;    /* #0f172a - slate-950 */
+    --foreground: 210 40% 98%;    /* #f8fafc - slate-50 */
+    
+    /* Primary - Electric Violet / Indigo */
+    --primary: 258 90% 66%;       /* #8b5cf6 - violet-500 */
+    --primary-hover: 258 90% 74%; /* violet-400 */
+    
+    /* Muted / Secondary */
+    --muted: 217 33% 17%;         /* #1e293b - slate-800 */
+    --muted-foreground: 215 20% 65%; /* #94a3b8 - slate-400 */
+    
+    /* Borders */
+    --border: 217 33% 17%;        /* #1e293b - slate-800 */
+  }
+
+  ::selection {
+    @apply bg-primary text-black;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+body {
+  @apply bg-background text-foreground;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.section-padding {
+    @apply px-4 py-20 sm:px-6 lg:px-8 lg:py-28;
+}
